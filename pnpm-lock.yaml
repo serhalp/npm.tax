@@ -236,7 +236,7 @@ importers:
         version: 6.3.1(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
       knip:
         specifier: ^6.31.0
-        version: 6.51.1
+        version: 6.52.0
       oxfmt:
         specifier: ^0.81.0
         version: 0.81.0
@@ -3278,8 +3278,8 @@ packages:
     resolution: {integrity: sha512-+KJGIyHgkGuIq3IEBNftfhW/LfWhXUIY6OmyVWjliu5KH1y0fw7VQ8YndE2O4qZdMSd9SqbnC8GOcZEy0Om7sA==}
     engines: {node: '>=18'}
 
-  knip@6.51.1:
-    resolution: {integrity: sha512-708u8ARC50tYA/dwMrLFWwD7LeD/FQOX7uO8p2Ms9pY0xHSUtpinClv5laFTPj9dig1uHOrHKNAexOA6bADl0w==}
+  knip@6.52.0:
+    resolution: {integrity: sha512-GAYxjBb/id8DnnXigY3sPDdl+933Gf3urGPcrH6eHWEVThtHDSl6MrrOfn8lnnmJ+0a8903FqTDbZQsKwskKYg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -7222,7 +7222,7 @@ snapshots:
 
   jwt-decode@4.0.0: {}
 
-  knip@6.51.1:
+  knip@6.52.0:
     dependencies:
       formatly: 0.12.3
       get-tsconfig: 4.14.3
