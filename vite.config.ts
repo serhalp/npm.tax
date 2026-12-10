@@ -16,7 +16,7 @@ const config = defineConfig({
   },
   plugins: [
     tailwindcss(),
-    netlify(),
+    netlify({ target: "server" }),
     tanstackStart(),
     viteReact(),
     Sonda({
